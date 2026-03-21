@@ -116,7 +116,7 @@ const BuyBPCPayment = () => {
         <div className="mb-3 border-t pt-3">
           <p className="text-gray-500 text-xs">Account Number</p>
           <div className="flex justify-between items-center">
-            <p className="text-lg font-bold">9048013331</p>
+            <p className="text-lg font-bold">5808518437</p>
             <Button
               variant="default"
               size="sm"
@@ -136,7 +136,7 @@ const BuyBPCPayment = () => {
 
         <div className="mb-3 border-t pt-3">
           <p className="text-gray-500 text-xs">Account Name</p>
-          <p className="text-lg font-bold">ABRAHAM-OJONIYI</p>
+          <p className="text-lg font-bold">SUNDAY-OLUWAKOYA</p>
         </div>
       </div>
 
