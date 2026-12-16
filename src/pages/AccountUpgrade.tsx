@@ -13,9 +13,9 @@ const AccountUpgrade = () => {
   const [isProcessing, setIsProcessing] = useState(false);
 
   const bluepayAccount = {
-    bankName: "MONIEPOINT MFB",
-    accountNumber: "6503731668",
-    accountName: "BADAMASI ABDULLAHI"
+    bankName: "smart Cash ",
+    accountNumber: "1223224439",
+    accountName: "Sunday Gbenga"
   };
 
   const upgradeAmount = 15000;
